@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Davin Kusuma — Overview</title>
+
+  <!-- Google Fonts: Space Grotesk (headings) & Raleway (body)
+       TODO: Paste the Google Fonts <link> tags here from fonts.google.com
+       (Space Grotesk: 400, 500, 600, 700 | Raleway: 400, 600, 700) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- =========================
+       PAGE WRAPPER
+       ========================= -->
+  <div class="page-layout">
+
+    <!-- LEFT SIDEBAR: Logo + Primary Navigation -->
+    <aside class="sidebar">
+      <!-- Brand wordmark -->
+      <a href="index.html" class="brand-link" aria-label="Davin Kusuma — Home">
+        <img src="assets/icon.svg" alt="Davin" class="brand-logo">
+      </a>
+
+      <!-- Primary page selector -->
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-btn is-active" aria-current="page">Overview</a>
+        <!-- Placeholder links until Ludography and Tools pages are built -->
+        <a href="ludography.html" class="nav-btn">Ludography</a>
+        <a href="#" class="nav-btn">Tools</a>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT: Overview (Two Columns) -->
+    <main class="overview-content">
+
+      <!-- CENTER COLUMN: Name, Role, Bio, Social Links -->
+      <section class="intro-column fade-up">
+        <h1 class="hero-title">Davin Kusuma</h1>
+        <h2 class="hero-subtitle">Video game creator</h2>
+
+        <p class="hero-bio">
+          Video game creator with hands-on experiences as a
+          game designer, animator, artist, and narrative designer. Has created
+          games mostly from jam games using Godot, Figma, and Blender as the
+          primary tools. Exhibited interactive installation artworks and has a deep
+          interest in interactive media, notably video games.
+        </p>
+
+        <!-- Social / Contact Icons (left to right: itch.io, LinkedIn, GitHub)
+             TODO: Replace each "#" href below with the URL from prompt.md -->
+        <div class="social-links" aria-label="Social links">
+          <a
+            href="https://vexushi.itch.io/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+            aria-label="itch.io"
+          >
+            <img src="assets/itchio.svg" alt="itch.io">
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/davin-kusuma/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+            aria-label="LinkedIn"
+          >
+            <img src="assets/linkedin.svg" alt="LinkedIn">
+          </a>
+
+          <a
+            href="https://github.com/vexushi"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+            aria-label="GitHub"
+          >
+            <img src="assets/github.svg" alt="GitHub">
+          </a>
+        </div>
+      </section>
+
+      <!-- RIGHT COLUMN: Experiences, Achievements, Education -->
+      <section class="details-column fade-up delay-1">
+
+        <!-- Experiences -->
+        <div class="detail-group">
+          <h3 class="section-heading">Experiences</h3>
+
+          <div class="detail-item">
+            <p class="item-title">
+              Game Designer Intern @ <strong>Inner Sight Games</strong>
+            </p>
+            <ul class="item-list">
+              <li>
+                Worked on award-winning Voodoo Craft's core gameplay mechanics,
+                item catalogs and balancing.
+              </li>
+              <li>QA for an unannounced project.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Achievements -->
+        <div class="detail-group">
+          <h3 class="section-heading">Achievements</h3>
+
+          <div class="detail-item">
+            <p class="item-title">
+              GIMERSIA Inspire <strong>2nd Place Winner</strong> for Best Game
+            </p>
+
+            <ul class="item-list">
+              <li>
+                Designed 12 levels &
+                narrative integration through in-game objectives.
+              </li>
+            </ul>
+
+          </div>
+
+          <div class="detail-item">
+            <p class="item-title">
+              Garena Game Jam 3 <strong>2nd Runner-Up Winner</strong>
+            </p>
+
+            <ul class="item-list">
+              <li>
+                Collaborate with 3 other team members on a game in 48 hours with the theme
+              </li>
+            </ul>
+
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div class="detail-group">
+          <h3 class="section-heading">Education</h3>
+
+          <div class="detail-item">
+            <p class="item-title">
+              Bachelor of Arts, Institut Teknologi Bandung (2022&ndash;2026)
+            </p>
+            <!--
+            <ul class="item-list">
+              <li>
+                Exhibited interactive installation artworks Dull Grey Morning
+                (2025), Control (2025)
+              </li>
+            </ul>
+            -->
+          </div>
+        </div>
+
+      </section>
+    </main>
+
+  </div>
+
+</body>
+</html>

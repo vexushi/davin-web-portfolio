@@ -1,0 +1,709 @@
+/* =========================================================
+   1. DESIGN TOKENS (easy to adjust for polish / QA)
+   ========================================================= */
+:root {
+  /* Color Palette */
+  --color-text: #2F2932;        /* Body & primary text */
+  --color-primary: #282DB0;     /* Important highlights & active nav */
+  --color-accent: #F3AC55;      /* Accents & hovered block buttons */
+  --color-muted: #BDAFB6;       /* Unselected text buttons */
+  --color-bg: #F6F5F2;          /* Page background */
+
+  /* Typography Families */
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Raleway', sans-serif;
+
+  /* Typography Scale */
+  --size-title: 72px;           /* Davin Kusuma */
+  --size-subtitle: 48px;        /* Video game creator and visual artist */
+  --size-nav: 32px;             /* Overview, Ludography, Tools */
+  --size-heading: 24px;         /* Experiences, Achievements, Education */
+  --size-body: 18px;            /* Paragraphs & list items */
+}
+
+/* =========================================================
+   2. RESET & BASE STYLES
+   ========================================================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  min-height: 100%;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--size-body);
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* =========================================================
+   3. PAGE LAYOUT (Matches 1920x1080 Ruler Guides, 100% fluid)
+   Vertical Guides:
+   - X = 480px  (25%)   -> Intro column starts
+   - X = 1152px (60%)   -> Details column starts
+   - X = 1680px (87.5%) -> Content right edge (12.5% right margin)
+   Horizontal Guides:
+   - Y = 108px  (10%)   -> Logo bottom line
+   - Y = 216px  (20%)   -> Main content top band
+   - Y = 360px  (33.3%) -> Title / Subtitle boundary
+   - Y = 540px  (50%)   -> Subtitle / Bio boundary
+   - Y = 720px  (66.7%) -> Bio / Social icons boundary
+   - Y = 864px  (80%)   -> Bottom content boundary
+   ========================================================= */
+.page-layout {
+  display: grid;
+  grid-template-columns: 25% 75%;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* =========================================================
+   4. LEFT SIDEBAR (Logo + Text Navigation)
+   ========================================================= */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: clamp(44px, 7vh, 76px);
+  padding-left: clamp(28px, 4vw, 76px);
+  padding-right: 24px;
+  gap: clamp(32px, 4.8vh, 52px);
+}
+
+.brand-link {
+  display: inline-block;
+  line-height: 0;
+  transition: transform 0.2s ease;
+}
+
+.brand-link:hover {
+  transform: scale(1.04);
+}
+
+.brand-logo {
+  width: clamp(76px, 5vw, 96px);
+  height: auto;
+  display: block;
+}
+
+.primary-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(20px, 3vh, 32px);
+}
+
+/* Text button states per prompt.md:
+   - Default (unselected): #BDAFB6
+   - Hover: #2F2932 (no underline)
+   - Active (selected): #282DB0 (with underline) */
+.nav-btn {
+  font-family: var(--font-heading);
+  font-size: var(--size-nav);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--color-muted);
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-btn:hover {
+  color: var(--color-text);
+  transform: translateX(3px);
+}
+
+.nav-btn.is-active {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
+
+.nav-btn.is-active:hover {
+  color: var(--color-primary);
+  transform: none;
+}
+
+/* =========================================================
+   5. MAIN OVERVIEW CONTENT (Intro 35% + Details 27.5% + Margin 12.5%)
+   ========================================================= */
+.overview-content {
+  display: grid;
+  grid-template-columns: 35fr 27.5fr;
+  align-items: start;
+  padding-top: clamp(120px, 23vh, 250px);
+  padding-right: 10.5vw;
+  padding-bottom: clamp(48px, 10vh, 108px);
+}
+
+/* --- Intro / Hero Column (X: 480px -> 1152px at 1920px) --- */
+.intro-column {
+  padding-right: clamp(24px, 3.2vw, 60px);
+}
+
+.hero-title {
+  font-family: var(--font-heading);
+  font-size: var(--size-title);
+  font-weight: 500;
+  line-height: 1.05;
+  color: var(--color-text);
+  margin-bottom: clamp(32px, 5.8vh, 64px);
+}
+
+.hero-subtitle {
+  font-family: var(--font-heading);
+  font-size: var(--size-subtitle);
+  font-weight: 400;
+  line-height: 1.12;
+  color: var(--color-primary);
+  margin-bottom: clamp(36px, 6.2vh, 68px);
+}
+
+.hero-bio {
+  font-family: var(--font-body);
+  font-size: var(--size-body);
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--color-text);
+  max-width: 45ch;
+  margin-bottom: clamp(36px, 6.4vh, 72px);
+  text-align: justify;
+}
+
+/* --- Social / Contact Icons --- */
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.social-link img {
+  width: 44px;
+  height: 44px;
+  display: block;
+}
+
+.social-link:hover {
+  transform: translateY(-4px);
+  opacity: 0.85;
+}
+
+/* --- Right Column (X: 1152px -> 1680px at 1920px) --- */
+.details-column {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(18px, 3.6vh, 40px);
+}
+
+.section-heading {
+  font-family: var(--font-heading);
+  font-size: var(--size-heading);
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--color-text);
+  margin-bottom: 14px;
+}
+
+.detail-item + .detail-item {
+  margin-top: 20px;
+}
+
+.item-title {
+  font-family: var(--font-body);
+  font-size: var(--size-body);
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+.item-title strong {
+  font-weight: 700;
+}
+
+.item-list {
+  list-style-type: disc;
+  padding-left: 22px;
+}
+
+.item-list li {
+  font-family: var(--font-body);
+  font-size: var(--size-body);
+  line-height: 1.38;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+/* =========================================================
+   6. SUBTLE ENTRANCE ANIMATIONS
+   ========================================================= */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  opacity: 0;
+  animation: fadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.delay-1 {
+  animation-delay: 0.12s;
+}
+
+/* Respect user accessibility preferences for reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .fade-up {
+    opacity: 1;
+    animation: none;
+  }
+
+  .brand-link,
+  .nav-btn,
+  .social-link {
+    transition: none;
+  }
+}
+
+/* =========================================================
+   7. RESPONSIVE ADJUSTMENTS (Tablet & Mobile)
+   ========================================================= */
+@media (max-width: 1120px) {
+  .page-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 36px 32px;
+  }
+
+  .sidebar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0;
+    gap: 24px;
+  }
+
+  .primary-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+
+  .overview-content {
+    padding: 0;
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .intro-column {
+    padding-right: 0;
+  }
+
+  .hero-title {
+    font-size: 52px;
+  }
+
+  .hero-subtitle {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 600px) {
+  .page-layout {
+    padding: 28px 20px;
+  }
+
+  .nav-btn {
+    font-size: 24px;
+  }
+
+  .hero-title {
+    font-size: 40px;
+  }
+
+  .hero-subtitle {
+    font-size: 28px;
+  }
+}
+
+/* =========================================================
+   8. LUDOGRAPHY PAGE (Sticky Left Navs + Scrollable Game Content)
+   ========================================================= */
+.ludography-layout {
+  display: grid;
+  grid-template-columns: minmax(340px, 34%) 1fr;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.ludography-sidebar {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: clamp(44px, 7vh, 76px);
+  padding-left: clamp(28px, 4vw, 76px);
+  padding-right: 32px;
+  gap: clamp(32px, 4.8vh, 52px);
+}
+
+.nav-columns {
+  display: flex;
+  align-items: stretch;
+  gap: clamp(20px, 2vw, 36px);
+}
+
+.nav-divider {
+  width: 1.5px;
+  background-color: var(--color-muted);
+  flex-shrink: 0;
+}
+
+.game-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(18px, 2.8vh, 28px);
+}
+
+/* Game selector text buttons (matches .nav-btn states) */
+.game-nav-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--font-heading);
+  font-size: var(--size-nav);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--color-muted);
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.game-nav-btn:hover {
+  color: var(--color-text);
+  transform: translateX(3px);
+}
+
+.game-nav-btn.is-active {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
+
+.game-nav-btn.is-active:hover {
+  color: var(--color-primary);
+  transform: none;
+}
+
+/* --- Right Content Area --- */
+.game-content {
+  padding-top: clamp(64px, 10vh, 108px);
+  padding-right: 10.5vw;
+  padding-bottom: clamp(64px, 12vh, 120px);
+  padding-left: clamp(24px, 2vw, 48px);
+}
+
+.game-article {
+  max-width: 980px;
+}
+
+/* Full-width banner image / placeholder */
+.game-banner-placeholder,
+.game-banner-img {
+  width: 100%;
+  aspect-ratio: 16 / 5.2;
+  display: block;
+  object-fit: cover;
+  background-color: #D9D9D9;
+  margin-bottom: 24px;
+}
+
+.game-summary {
+  font-family: var(--font-body);
+  font-size: var(--size-body);
+  line-height: 1.45;
+  color: var(--color-text);
+  margin-bottom: 24px;
+}
+
+/* Metadata rows (Role ->, Team ->, Genre ->, Tags ->, Tools ->, Platform ->) */
+.game-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.game-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-family: var(--font-body);
+  font-size: var(--size-body);
+  line-height: 1.35;
+}
+
+.game-meta-label {
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.game-meta-value {
+  font-weight: 400;
+  color: var(--color-text);
+}
+
+/* Block button (solid #282DB0, hovers to accent #F3AC55 per prompt.md) */
+.block-btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background-color: var(--color-primary);
+  color: var(--color-bg);
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 2px;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  margin-bottom: 56px;
+}
+
+.block-btn:hover {
+  background-color: var(--color-accent);
+  color: var(--color-text);
+  transform: translateY(-2px);
+}
+
+/* Modular content sections */
+.game-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+}
+
+.game-section-heading {
+  font-family: var(--font-heading);
+  font-size: var(--size-heading);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--color-text);
+  margin-bottom: 16px;
+}
+
+.game-paragraph {
+  font-family: var(--font-body);
+  font-size: var(--size-body);
+  line-height: 1.5;
+  color: var(--color-text);
+}
+
+.game-text-section .game-paragraph + .game-paragraph {
+  margin-top: 14px;
+}
+
+/* Inline image + text block (width set in % via --media-width, height follows aspect ratio) */
+.game-media-text {
+  display: grid;
+  grid-template-columns: var(--media-width, 35%) 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.game-inline-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.game-inline-placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  display: block;
+  background-color: #D9D9D9;
+}
+
+.game-media-copy .game-paragraph + .game-paragraph {
+  margin-top: 16px;
+}
+
+/* Full-width / centered standalone image block */
+.game-full-media {
+  width: 100%;
+}
+
+.game-full-img {
+  display: block;
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.game-full-placeholder {
+  display: block;
+  width: 100%;
+  height: 280px;
+  max-width: 100%;
+  margin: 0 auto;
+  background-color: #D9D9D9;
+}
+
+.game-media-caption {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.4;
+  color: var(--color-text);
+  opacity: 0.78;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Bullet and numbered list block */
+.game-list {
+  list-style-type: disc;
+  padding-left: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.game-list-numbered {
+  list-style-type: decimal;
+}
+
+.game-list li {
+  font-family: var(--font-body);
+  font-size: var(--size-body);
+  line-height: 1.45;
+  color: var(--color-text);
+}
+
+/* Table block */
+.game-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.game-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-body);
+  font-size: var(--size-body);
+  color: var(--color-text);
+}
+
+.game-table th,
+.game-table td {
+  text-align: left;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--color-muted);
+  vertical-align: top;
+}
+
+.game-table th {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  border-bottom: 2px solid var(--color-text);
+}
+
+/* Optional per-game footer */
+.game-footer {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-muted);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--color-text);
+  opacity: 0.8;
+}
+
+/* Reduced motion support for new Ludography controls */
+@media (prefers-reduced-motion: reduce) {
+  .game-nav-btn,
+  .block-btn {
+    transition: none;
+  }
+}
+
+/* --- Ludography Responsive Adjustments --- */
+@media (max-width: 1120px) {
+  .ludography-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .ludography-sidebar {
+    position: static;
+    padding: 36px 32px 0;
+    gap: 24px;
+  }
+
+  .nav-columns {
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+  }
+
+  .nav-divider {
+    width: 100%;
+    height: 1.5px;
+  }
+
+  .game-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .game-content {
+    padding: 40px 32px 64px;
+  }
+}
+
+@media (max-width: 720px) {
+  .game-media-text {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .ludography-sidebar {
+    padding: 28px 20px 0;
+  }
+
+  .game-nav-btn {
+    font-size: 24px;
+  }
+
+  .game-content {
+    padding: 32px 20px 56px;
+  }
+}
