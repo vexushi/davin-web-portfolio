@@ -25,67 +25,67 @@
    ===================================================================== */
 
 const GAMES = [
-  {
-    id: "example",               // Unique short ID (lowercase, hyphens only)
-    title: "Example",            // Name shown in the sidebar list
-    banner: "",                      // Example: "assets/games/magnum-opus-banner.png"
-    summary: "Small descriptor for the game. No need to be overly detailed. Just to give context for future explanations in this page.",
-    role: "Lead Game Designer",
-    team: "Studiobarista",
-    genre: "Roguelike RPG",
-    tags: "Turn-based combat, 2D side-scrolling, hand-drawn",
-    tools: "Godot 4, Figma",
-    platform: "Windows, Web HTML (itch.io)",
-    itchUrl: "#",                    // Replace "#" with the game's itch.io URL
+  // {
+  //   id: "example",               // Unique short ID (lowercase, hyphens only)
+  //   title: "Example",            // Name shown in the sidebar list
+  //   banner: "",                      // Example: "assets/games/magnum-opus-banner.png"
+  //   summary: "Small descriptor for the game. No need to be overly detailed. Just to give context for future explanations in this page.",
+  //   role: "Lead Game Designer",
+  //   team: "Studiobarista",
+  //   genre: "Roguelike RPG",
+  //   tags: "Turn-based combat, 2D side-scrolling, hand-drawn",
+  //   tools: "Godot 4, Figma",
+  //   platform: "Windows, Web HTML (itch.io)",
+  //   itchUrl: "#",                    // Replace "#" with the game's itch.io URL
 
-    // Content blocks shown below the button (add/remove/reorder freely)
-    sections: [
-      {
-        type: "text",
-        heading: "",
-        body: "I collaborated across design, art, and engineering to replace fixed recipes with a compact, data-audited crafting loop — combining rapid AI-assisted prototyping in **Godot 4** with spreadsheet balancing and custom CSV export checks."
-      },
-      {
-        type: "media-text",
-        image: "",                   // Example: "assets/games/magnum-opus-1.png"
-        imageWidth: "35%",           // Adjustable width % (image height follows aspect ratio)
-        alt: "Magnum Opus screenshot",
-        paragraphs: [
-          "Inline images. Supports **bold** and *italic* formatting. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-          "Scrollable. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-        ]
-      },
-      {
-        type: "image",
-        heading: "",                 // Optional heading above the image
-        image: "",                   // Example: "assets/games/magnum-opus-wide.png"
-        width: "100%",               // Use e.g. "70%" to make it narrower & centered
-        height: "280px",             // Adjustable height (leave "" to follow natural aspect ratio)
-        alt: "Magnum Opus full-width showcase",
-        caption: "*Optional caption* aligned below the image."
-      },
-      {
-        type: "list",
-        heading: "List Example",
-        style: "bullet",             // "bullet" or "number"
-        items: [
-          "**First item** with bold emphasis",
-          "Second item with *italic* note"
-        ]
-      },
-      {
-        type: "table",
-        heading: "Table Example",
-        headers: ["Element", "Details"],
-        rows: [
-          ["**Combat**", "Turn-based side-scrolling"],
-          ["**Balancing**", "Spreadsheet + CSV export checks"]
-        ]
-      }
-    ],
+  //   // Content blocks shown below the button (add/remove/reorder freely)
+  //   sections: [
+  //     {
+  //       type: "text",
+  //       heading: "",
+  //       body: "I collaborated across design, art, and engineering to replace fixed recipes with a compact, data-audited crafting loop — combining rapid AI-assisted prototyping in **Godot 4** with spreadsheet balancing and custom CSV export checks."
+  //     },
+  //     {
+  //       type: "media-text",
+  //       image: "",                   // Example: "assets/games/magnum-opus-1.png"
+  //       imageWidth: "35%",           // Adjustable width % (image height follows aspect ratio)
+  //       alt: "Magnum Opus screenshot",
+  //       paragraphs: [
+  //         "Inline images. Supports **bold** and *italic* formatting. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+  //         "Scrollable. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+  //       ]
+  //     },
+  //     {
+  //       type: "image",
+  //       heading: "",                 // Optional heading above the image
+  //       image: "",                   // Example: "assets/games/magnum-opus-wide.png"
+  //       width: "100%",               // Use e.g. "70%" to make it narrower & centered
+  //       height: "280px",             // Adjustable height (leave "" to follow natural aspect ratio)
+  //       alt: "Magnum Opus full-width showcase",
+  //       caption: "*Optional caption* aligned below the image."
+  //     },
+  //     {
+  //       type: "list",
+  //       heading: "List Example",
+  //       style: "bullet",             // "bullet" or "number"
+  //       items: [
+  //         "**First item** with bold emphasis",
+  //         "Second item with *italic* note"
+  //       ]
+  //     },
+  //     {
+  //       type: "table",
+  //       heading: "Table Example",
+  //       headers: ["Element", "Details"],
+  //       rows: [
+  //         ["**Combat**", "Turn-based side-scrolling"],
+  //         ["**Balancing**", "Spreadsheet + CSV export checks"]
+  //       ]
+  //     }
+  //   ],
 
-    footer: "Optional footer text — remove or leave empty (\"\") if a game doesn't need one."
-  },
+  //   footer: "Optional footer text — remove or leave empty (\"\") if a game doesn't need one."
+  // },
 
   {
     id: "magnum-opus",
