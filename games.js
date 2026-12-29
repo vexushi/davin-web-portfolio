@@ -96,7 +96,7 @@ const GAMES = [
     team: "StudioBarista · Dec 2026 – Present",
     genre: "Turn-Based Alchemy Roguelike",
     tags: "Turn-based combat, modular crafting, 2D side-scrolling, hand-drawn",
-    tools: "Godot 4 (GDScript), Figma, Google Sheets, Custom CSV Exporter, AI-Assisted Prototyping (Claude, Gemini)",
+    tools: "Godot 4, Figma, Google Sheets",
     platform: "Windows, Web HTML (itch.io)",
     itchUrl: "https://qichu.itch.io/magnum-opus",
 
