@@ -96,9 +96,9 @@ const GAMES = [
     team: "StudioBarista | Dec 2026 – Present",
     genre: "Turn-Based Alchemy Roguelike",
     tags: "Turn-based combat, modular crafting, 2D side-scrolling, hand-drawn",
-    tools: "Godot 4 (GDScript), Figma, Google Sheets",
+    tools: "Godot 4, Figma, Google Sheets",
     platform: "Windows, Web HTML (itch.io)",
-    itchUrl: "https://vexushi.itch.io/magnum-opus",
+    itchUrl: "https://qichu.itch.io/magnum-opus",
 
     sections: [
       {
@@ -180,71 +180,245 @@ const GAMES = [
     footer: "Detailed systems & economy audit documentation available upon request."
   },
 
-
-
   {
     id: "cat-notes",
     title: "Cat Notes",
-    banner: "",
-    summary: "Short description for Cat Notes. Replace this with your own context.",
-    role: "",
-    team: "",
-    genre: "Genre here",
-    tags: "Tag 1, Tag 2, Tag 3",
-    tools: "",
-    platform: "Platform here",
-    itchUrl: "#",
+    banner: "", // Optional: wide hero screenshot or key art (e.g. "assets/games/cat-notes-banner.png")
+    summary: "A cozy isometric spatial puzzle game inspired by Is This Seat Taken?, created for GIMERSIA Inspire 2025 (2nd Place Winner, Best Visual Nominee). Playing from a first-person perspective as an overly organized pet owner, players arrange fussy cats into sleeping spots by tracking shifting preferences that double as the game’s story.",
+    role: "Game Designer, Narrative Designer, Music Composer",
+    team: "StudioBarista (4-person jam team) · Nov – Dec 2025",
+    genre: "Isometric Spatial Puzzle",
+    tags: "2D, isometric, spatial puzzle, cozy, narrative, point & click",
+    tools: "Godot 4, Figma",
+    platform: "Windows, macOS (itch.io)",
+    itchUrl: "https://vexushi.itch.io/cat-notes",
+
     sections: [
       {
         type: "text",
-        heading: "Heading",
-        body: "Add your contributions and design notes for Cat Notes here."
+        heading: "Concept & Adapting the Model",
+        body: [
+          "Developed for **GIMERSIA Inspire** (hosted by Indonesia’s Ministry of Creative Economy / EKRAF) under the theme ***“Observe, Imitate, Modify,”*** *Cat Notes* takes Poti Poti Studio’s *Is This Seat Taken?* as its structural model. Early on, the core design question was deciding what to preserve versus what to transform so the game stood on its own.",
+          "What I wanted to keep was the charm of spatial seating puzzles driven by relatable, recurring characters whose dialogue doubles as stage rules. To make it distinct, *Cat Notes* shifts into a **first-person perspective**: you play as an overly organized owner keeping written notes on each cat’s habits. Because those preferences **change across stages**, learning the rules *is* the story — letting me design levels and narrative beats as a single connected arc rather than separating plot from puzzles."
+        ]
+      },
+      {
+        type: "image",
+        heading: "",
+        image: "", // Drop in your existing [img]: Cat Notes gameplay loop
+        width: "100%",
+        height: "", // Keeps natural aspect ratio without cropping
+        alt: "Cat Notes gameplay loop diagram",
+        caption: "*Cat Notes core gameplay loop: read shifting preferences, place cats, verify audiovisual feedback, and progress the story.*"
+      },
+      {
+        type: "text",
+        heading: "FTUE & Pacing New Rules",
+        body: "Because the core loop is simple and intuitive, onboarding relies on **learning by doing** with audiovisual feedback (animations and sound effects) instead of text tutorials. The opening stage strips out preference rules completely — players only need to assign each cat a sleeping spot, teaching drag-and-drop placement without cognitive overload. From there, new rule types are spaced across stages so players have time to master one layer before the next arrives, balancing clarity against repetition."
+      },
+      {
+        type: "media-text",
+        image: "", // Drop in your existing [gif]: Cat-to-cat affinity
+        imageWidth: "42%",
+        alt: "GIF showing cat-to-cat affinity affecting sleeping preferences",
+        paragraphs: [
+          "**Escalating Social Rules.** Once players grasp solo placement, stages layer in interpersonal rules — cats that dislike sharing space, prefer specific neighbors, or favor certain rooms.",
+          "Spacing these introductions out gives each mechanic room to breathe while steadily expanding the number of constraints players must juggle per room."
+        ]
+      },
+      {
+        type: "media-text",
+        image: "", // Drop in your existing [gif]: Environmental toggle (TV)
+        imageWidth: "42%",
+        alt: "GIF showing environmental toggles affecting cat preferences",
+        paragraphs: [
+          "**Interactive Environments & Playtest Polish.** Later stages let players toggle room objects that affect specific cats — such as a television that one cat loves watching while others despise it — turning the room itself into an active puzzle piece.",
+          "Through incubation playtesting (expanding and redesigning levels up to Level 12), we also zoomed out the camera, widened cat collision boxes, and sharpened action feedback to reduce misclicks and clarify state changes."
+        ]
+      },
+      {
+        type: "table",
+        heading: "Key Design Decisions & Trade-Offs",
+        headers: ["Design Problem", "Decision Made", "Why (Reasoning)"],
+        rows: [
+          [
+            "**Avoiding a 1:1 Clone**",
+            "Reframed seating rules as a **first-person pet-owner notebook** tracking evolving cat habits.",
+            "Keeps the cozy, relatable rule-puzzle appeal of the model while creating a personal, story-driven hook."
+          ],
+          [
+            "**Tutorial Overload**",
+            "Removed all preference rules from **Level 1** and relied on animations + SFX.",
+            "Teaches core drag-and-drop controls cleanly before introducing constraints, preventing early drop-off."
+          ],
+          [
+            "**Story Cutting Puzzle Complexity**",
+            "Added **clashing multi-preferences** when narrative beats temporarily removed cats from a stage.",
+            "Compensates for fewer active pieces so mid-to-late stages maintain satisfying puzzle tension."
+          ],
+          [
+            "**Post-Climax Difficulty Dip**",
+            "Deliberately **kept the final stages easier** during the story’s resolution.",
+            "Matches gameplay intensity to the emotional cooldown instead of forcing artificial difficulty at the ending."
+          ]
+        ]
+      },
+      {
+        type: "text",
+        heading: "When Narrative Drives the Difficulty Curve",
+        body: [
+          "Designing levels and narrative simultaneously created an unexpected trade-off: story beats directly reshaped puzzle complexity. When the plot called for certain cats to be absent from a stage, fewer pieces immediately made the puzzle easier and risked flattening the difficulty curve.",
+          "In mid-to-late stages, I solved that by layering **conflicting individual preferences** onto the remaining cats to keep the thinking dense. Yet in the final stages — during the story’s *moment of resolve* after the climax — I chose **not** to force difficulty back up, letting the gentler puzzles mirror the emotional cooldown of the ending."
+        ]
       }
     ],
-    footer: ""
+
+    footer: "GIMERSIA Inspire 2025 — 2nd Place Winner & Best Visual Nominee."
   },
 
   {
     id: "get-flagged",
     title: "Get Flagged!",
-    banner: "",
-    summary: "Short description for Get Flagged!. Replace this with your own context.",
-    role: "",
-    team: "",
-    genre: "Genre here",
-    tags: "Tag 1, Tag 2, Tag 3",
-    tools: "",
-    platform: "Platform here",
-    itchUrl: "#",
+    banner: "", // Optional: wide key art or Stage 1 title capture (e.g. "assets/games/get-flagged-banner.png")
+    summary: "A short puzzle game built to subvert player expectations and existing game mental models — created for Garena Game Jam 3 (2nd Runner-Up / 3rd Place) under the theme “Nothing Works as Expected.” **Best played first before reading below so the stage twists land unspoiled.**",
+    role: "Game Designer", // Update if you also handled programming, art, or audio
+    team: "qichu (Collaborative Jam Team) · Feb 2026",
+    genre: "Meta / Rule-Subversion Puzzle",
+    tags: "Puzzle, experimental, mental models, comedy, ragebait",
+    tools: "Godot 4",
+    platform: "Windows (itch.io)",
+    itchUrl: "https://qichu.itch.io/get-flagged", // Replace "#" with the direct itch.io link to Get Flagged!
+
     sections: [
       {
         type: "text",
-        heading: "Heading",
-        body: "Add your contributions and design notes for Get Flagged! here."
+        heading: "Working With a Theme Instead of a Core Loop",
+        body: [
+          "Unlike my other projects, *Get Flagged!* was not built around one recurring mechanic. Built spontaneously during **Garena Game Jam 3** under the theme ***“Nothing Works as Expected,”*** it came out of rapid brainstorming and simultaneous prototyping — the most collective jam process I’ve worked on, with everyone tossing in unexpected ideas and filtering out what wasn’t realistic in the jam window.",
+          "Our first pitch — moving a **UI element** instead of the player in a classic first-person view — was playful, but couldn’t carry an entire game on its own. We explored other directions (*manipulating the camera*, *messing with progress bars and timers*, *swapping the controlled object*), yet each one hit the same wall: **a single weird trick only surprises players once.** Once the first stage reveals the gimmick, the rest of the game stops breaking expectations."
+        ]
+      },
+      {
+        type: "image",
+        heading: "",
+        image: "", // Optional: non-spoiler 3-panel strip showing Stages 1 -> 2 -> 3 setup (remove block if unused)
+        width: "100%",
+        height: "",
+        alt: "Non-spoiler progression comparing early stages in Get Flagged!",
+        caption: "*Each stage borrows a familiar element from the previous one to rebuild pattern recognition — right before flipping the rule.*"
+      },
+      {
+        type: "table",
+        heading: "How We Sustained Surprise (Without Spoiling the Whole Game)",
+        headers: ["Stage Setup", "Mental Model Built", "How the Twist Breaks It"],
+        rows: [
+          [
+            "**Stage 1**",
+            "Introduces the controllable object and the consistent objective (reach the flag).",
+            "Establishes the baseline pattern players expect future stages to expand on."
+          ],
+          [
+            "**Stage 2**",
+            "Shows the *exact same* object and flag layout, signaling a normal follow-up stage.",
+            "**Flips the roles** between the player-controlled object and the flag."
+          ],
+          [
+            "**Stage 3**",
+            "Reverts back to Stage 1’s framing, now with a timer added on screen.",
+            "Players brace for time pressure, only to discover **the timer never counts down**."
+          ]
+        ]
+      },
+      {
+        type: "text",
+        heading: "Weaponizing Pattern Recognition",
+        body: "Instead of picking one gimmick, we combined our strongest ideas under one constant goal — that is **capturing the flag** — while changing the rule each stage. Players naturally look for repetition: Stage 1 teaches, Stage 2 builds, and Stage 3 combines. *Get Flagged!* mimics that ramp intentionally at the start of every stage so players feel confident about what’s coming, making each reversal hit harder without feeling completely disconnected."
+      },
+      {
+        type: "list",
+        heading: "Post-Jam Critique & Takeaways",
+        style: "bullet",
+        items: [
+          "**The blurry line between cleverness and annoyance:** Even after placing 3rd, I look back on this project critically rather than uncritically praising it. Subverting expectations sits right beside frustration — what many players call *“ragebait games”* — where unpredictability creates intrigue and irritation at the same time.",
+          "**Why it worked for a jam:** In a short, theme-driven showcase, maximizing playfulness and surprise matters more than long-term mechanical depth. Every twist stayed brief enough that experimentation felt funny rather than punishing.",
+          "**What I’d tighten for a fuller game:** Grounding each trick in clearer *before-and-after readability* — making sure players instantly laugh and see the logic behind a twist rather than wondering whether a stage is actually bugged."
+        ]
       }
     ],
-    footer: ""
+
+    footer: "Garena Game Jam 3 (Feb 2026) — 2nd Runner-Up (3rd Place)."
   },
 
   {
     id: "kopycut",
     title: "KopyCut",
-    banner: "",
-    summary: "Short description for KopyCut. Replace this with your own context.",
-    role: "",
-    team: "",
-    genre: "Genre here",
-    tags: "Tag 1, Tag 2, Tag 3",
-    tools: "",
-    platform: "Platform here",
-    itchUrl: "#",
+    banner: "", // Best fit: cropped key art of Cursor & the creatures (from pitch deck)
+    summary: "A casual grid-based puzzle game developed with Team Barista for GameJamPlus+ 2025. Players guide Cursor through a pastel computer world by editing terrain tiles beneath her — using single-use, whimsical creatures to copy, cut, and paste paths toward the goal.",
+    role: "Game Designer, Music Composer",
+    team: "Team Barista (11-person jam team) · Nov 2025",
+    genre: "Tile-Editing Spatial Puzzle",
+    tags: "2D, pastel, grid-based puzzle, cozy, computer world",
+    tools: "Godot Engine",
+    platform: "Windows (itch.io)",
+    itchUrl: "https://qichu.itch.io/kopycut",
+
     sections: [
       {
         type: "text",
-        heading: "Heading",
-        body: "Add your contributions and design notes for KopyCut here."
+        heading: "Core Concept: Limited Editing, Maximum Impact",
+        body: [
+          "*KopyCut* started from a simple pitch: **what if the player could literally edit the level** with familiar computer actions — copy, cut, and paste — to solve spatial puzzles? Rather than granting those abilities freely from anywhere, they are tied to **single-use creatures** placed carefully across each stage.",
+          "Making editing finite turns every placement into a planning puzzle. Players can’t brute-force a layout from anywhere on the board; they have to route *Cursor* toward the creatures scattered around the level and think carefully before spending a charge. That constraint anchors our main pillar: **limited editing, maximum impact**."
+        ]
+      },
+      {
+        type: "image",
+        heading: "",
+        image: "", // Drop in your existing [img]: KopyCut gameplay loop (matches the deck's Game Loop slide)
+        width: "100%",
+        height: "",
+        alt: "KopyCut core gameplay loop diagram",
+        caption: "*KopyCut core loop: locate single-use helper creatures, modify terrain tiles, avoid hazards, and reach the goal.*"
+      },
+      {
+        type: "media-text",
+        image: "", // Suggested: in-game screenshot of Cursor, tiles, and Copy/Turret creatures
+        imageWidth: "42%",
+        alt: "In-game view of KopyCut tile grid and computer-world creatures",
+        paragraphs: [
+          "**Spaced, Non-Verbal FTUE.** Carrying over my approach from *Kaimera*, new rules are introduced one at a time — spacing out **Copy**, **Cut**, and **Delete** across separate levels so players build confidence before combining them. Explanations stay minimal and embedded directly inside the level layouts.",
+          "**Emergent Interactions.** Designing around reusable world tiles also opened up unexpected puzzle uses — such as copying solid collision objects to **block deadly projectiles** from hazards like *Turret*, letting familiar editing verbs double as defensive tools."
+        ]
+      },
+      {
+        type: "table",
+        heading: "Retrospective Critique (October 2026 Build Review)",
+        headers: ["Issue Identified", "Why It Hurts the Experience", "How I’d Fix It"],
+        rows: [
+          [
+            "**Free-Hovering Movement on a Grid**",
+            "Pairing slippery, unlocked movement with a grid puzzle that demands exact tile placement creates a contradiction — turning logic problems into precision frustration.",
+            "Switch to crisp **grid-locked movement** aligned directly to tile coordinates so inputs match the puzzle’s actual rules."
+          ],
+          [
+            "**Pick Up → Place → Use Flow**",
+            "Requiring players to grab a creature, drop it onto a target spot, and *then* trigger its power adds unnecessary steps. Playtesters struggled to learn the sequence quickly.",
+            "Streamline each creature into a **single-charge consumable** — removing extra inputs and drastically simplifying the tutorial."
+          ],
+          [
+            "**Tonal Clash on “Consuming” Creatures**",
+            "Consuming cute, mascot-like helpers risks feeling dark or sinister, clashing directly with *KopyCut*’s playful pastel art direction.",
+            "Reframe consumption diegetically (e.g., *cheering, lending a charge, and floating away*) to cut friction without breaking the cozy tone."
+          ]
+        ]
+      },
+      {
+        type: "text",
+        heading: "Why Revisiting Old Builds Matters",
+        body: "Game jam momentum makes it easy to normalize awkward mechanics once you’ve played your own controls a hundred times. Stepping back months later to audit *KopyCut* with fresh eyes surfaced two core lessons I carry into newer puzzle work: **movement feel must reinforce the puzzle’s spatial rules**, and **charming thematic flavor should never add extra steps to a player’s core action**."
       }
     ],
-    footer: ""
-  }
+
+    footer: "GameJamPlus+ 2025 — Team Barista (original art & music, no generative AI used)."
+  },
 ];
