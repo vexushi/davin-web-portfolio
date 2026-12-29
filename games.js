@@ -180,28 +180,100 @@ const GAMES = [
     footer: "Detailed systems & economy audit documentation available upon request."
   },
 
-
-
   {
     id: "cat-notes",
     title: "Cat Notes",
-    banner: "",
-    summary: "Short description for Cat Notes. Replace this with your own context.",
-    role: "",
-    team: "",
-    genre: "Genre here",
-    tags: "Tag 1, Tag 2, Tag 3",
-    tools: "",
-    platform: "Platform here",
-    itchUrl: "#",
+    banner: "", // Optional: wide hero screenshot or key art (e.g. "assets/games/cat-notes-banner.png")
+    summary: "A cozy isometric spatial puzzle game inspired by Is This Seat Taken?, created for GIMERSIA Inspire 2025 (2nd Place Winner, Best Visual Nominee). Playing from a first-person perspective as an overly organized pet owner, players arrange fussy cats into sleeping spots by tracking shifting preferences that double as the game’s story.",
+    role: "Game Designer, Narrative Designer, Music Composer",
+    team: "StudioBarista (4-person jam team) · Nov – Dec 2025",
+    genre: "Isometric Spatial Puzzle",
+    tags: "2D, isometric, spatial puzzle, cozy, narrative, point & click",
+    tools: "Godot 4, Figma",
+    platform: "Windows, macOS (itch.io)",
+    itchUrl: "https://vexushi.itch.io/cat-notes",
+
     sections: [
       {
         type: "text",
-        heading: "Heading",
-        body: "Add your contributions and design notes for Cat Notes here."
+        heading: "Concept & Adapting the Model",
+        body: [
+          "Developed for **GIMERSIA Inspire** (hosted by Indonesia’s Ministry of Creative Economy / EKRAF) under the theme ***“Observe, Imitate, Modify,”*** *Cat Notes* takes Poti Poti Studio’s *Is This Seat Taken?* as its structural model. Early on, the core design question was deciding what to preserve versus what to transform so the game stood on its own.",
+          "What I wanted to keep was the charm of spatial seating puzzles driven by relatable, recurring characters whose dialogue doubles as stage rules. To make it distinct, *Cat Notes* shifts into a **first-person perspective**: you play as an overly organized owner keeping written notes on each cat’s habits. Because those preferences **change across stages**, learning the rules *is* the story — letting me design levels and narrative beats as a single connected arc rather than separating plot from puzzles."
+        ]
+      },
+      {
+        type: "image",
+        heading: "",
+        image: "", // Drop in your existing [img]: Cat Notes gameplay loop
+        width: "100%",
+        height: "", // Keeps natural aspect ratio without cropping
+        alt: "Cat Notes gameplay loop diagram",
+        caption: "*Cat Notes core gameplay loop: read shifting preferences, place cats, verify audiovisual feedback, and progress the story.*"
+      },
+      {
+        type: "text",
+        heading: "FTUE & Pacing New Rules",
+        body: "Because the core loop is simple and intuitive, onboarding relies on **learning by doing** with audiovisual feedback (animations and sound effects) instead of text tutorials. The opening stage strips out preference rules completely — players only need to assign each cat a sleeping spot, teaching drag-and-drop placement without cognitive overload. From there, new rule types are spaced across stages so players have time to master one layer before the next arrives, balancing clarity against repetition."
+      },
+      {
+        type: "media-text",
+        image: "", // Drop in your existing [gif]: Cat-to-cat affinity
+        imageWidth: "42%",
+        alt: "GIF showing cat-to-cat affinity affecting sleeping preferences",
+        paragraphs: [
+          "**Escalating Social Rules.** Once players grasp solo placement, stages layer in interpersonal rules — cats that dislike sharing space, prefer specific neighbors, or favor certain rooms.",
+          "Spacing these introductions out gives each mechanic room to breathe while steadily expanding the number of constraints players must juggle per room."
+        ]
+      },
+      {
+        type: "media-text",
+        image: "", // Drop in your existing [gif]: Environmental toggle (TV)
+        imageWidth: "42%",
+        alt: "GIF showing environmental toggles affecting cat preferences",
+        paragraphs: [
+          "**Interactive Environments & Playtest Polish.** Later stages let players toggle room objects that affect specific cats — such as a television that one cat loves watching while others despise it — turning the room itself into an active puzzle piece.",
+          "Through incubation playtesting (expanding and redesigning levels up to Level 12), we also zoomed out the camera, widened cat collision boxes, and sharpened action feedback to reduce misclicks and clarify state changes."
+        ]
+      },
+      {
+        type: "table",
+        heading: "Key Design Decisions & Trade-Offs",
+        headers: ["Design Problem", "Decision Made", "Why (Reasoning)"],
+        rows: [
+          [
+            "**Avoiding a 1:1 Clone**",
+            "Reframed seating rules as a **first-person pet-owner notebook** tracking evolving cat habits.",
+            "Keeps the cozy, relatable rule-puzzle appeal of the model while creating a personal, story-driven hook."
+          ],
+          [
+            "**Tutorial Overload**",
+            "Removed all preference rules from **Level 1** and relied on animations + SFX.",
+            "Teaches core drag-and-drop controls cleanly before introducing constraints, preventing early drop-off."
+          ],
+          [
+            "**Story Cutting Puzzle Complexity**",
+            "Added **clashing multi-preferences** when narrative beats temporarily removed cats from a stage.",
+            "Compensates for fewer active pieces so mid-to-late stages maintain satisfying puzzle tension."
+          ],
+          [
+            "**Post-Climax Difficulty Dip**",
+            "Deliberately **kept the final stages easier** during the story’s resolution.",
+            "Matches gameplay intensity to the emotional cooldown instead of forcing artificial difficulty at the ending."
+          ]
+        ]
+      },
+      {
+        type: "text",
+        heading: "When Narrative Drives the Difficulty Curve",
+        body: [
+          "Designing levels and narrative simultaneously created an unexpected trade-off: story beats directly reshaped puzzle complexity. When the plot called for certain cats to be absent from a stage, fewer pieces immediately made the puzzle easier and risked flattening the difficulty curve.",
+          "In mid-to-late stages, I solved that by layering **conflicting individual preferences** onto the remaining cats to keep the thinking dense. Yet in the final stages — during the story’s *moment of resolve* after the climax — I chose **not** to force difficulty back up, letting the gentler puzzles mirror the emotional cooldown of the ending."
+        ]
       }
     ],
-    footer: ""
+
+    footer: "GIMERSIA Inspire 2025 — 2nd Place Winner & Best Visual Nominee."
   },
 
   {
