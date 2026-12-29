@@ -352,22 +352,73 @@ const GAMES = [
   {
     id: "kopycut",
     title: "KopyCut",
-    banner: "",
-    summary: "Short description for KopyCut. Replace this with your own context.",
-    role: "",
-    team: "",
-    genre: "Genre here",
-    tags: "Tag 1, Tag 2, Tag 3",
-    tools: "",
-    platform: "Platform here",
+    banner: "", // Best fit: cropped key art of Cursor & the creatures (from pitch deck)
+    summary: "A casual grid-based puzzle game developed with Team Barista for GameJamPlus+ 2025. Players guide Cursor through a pastel computer world by editing terrain tiles beneath her — using single-use, whimsical creatures to copy, cut, and paste paths toward the goal.",
+    role: "Game Designer, Music Composer",
+    team: "Team Barista (11-person jam team) · Nov 2025",
+    genre: "Tile-Editing Spatial Puzzle",
+    tags: "2D, pastel, grid-based puzzle, cozy, computer world",
+    tools: "Godot Engine",
+    platform: "Windows (itch.io)",
     itchUrl: "https://qichu.itch.io/kopycut",
+
     sections: [
       {
         type: "text",
-        heading: "Heading",
-        body: "Add your contributions and design notes for KopyCut here."
+        heading: "Core Concept: Limited Editing, Maximum Impact",
+        body: [
+          "*KopyCut* started from a simple pitch: **what if the player could literally edit the level** with familiar computer actions — copy, cut, and paste — to solve spatial puzzles? Rather than granting those abilities freely from anywhere, they are tied to **single-use creatures** placed carefully across each stage.",
+          "Making editing finite turns every placement into a planning puzzle. Players can’t brute-force a layout from anywhere on the board; they have to route *Cursor* toward the creatures scattered around the level and think carefully before spending a charge. That constraint anchors our main pillar: **limited editing, maximum impact**."
+        ]
+      },
+      {
+        type: "image",
+        heading: "",
+        image: "", // Drop in your existing [img]: KopyCut gameplay loop (matches the deck's Game Loop slide)
+        width: "100%",
+        height: "",
+        alt: "KopyCut core gameplay loop diagram",
+        caption: "*KopyCut core loop: locate single-use helper creatures, modify terrain tiles, avoid hazards, and reach the goal.*"
+      },
+      {
+        type: "media-text",
+        image: "", // Suggested: in-game screenshot of Cursor, tiles, and Copy/Turret creatures
+        imageWidth: "42%",
+        alt: "In-game view of KopyCut tile grid and computer-world creatures",
+        paragraphs: [
+          "**Spaced, Non-Verbal FTUE.** Carrying over my approach from *Kaimera*, new rules are introduced one at a time — spacing out **Copy**, **Cut**, and **Delete** across separate levels so players build confidence before combining them. Explanations stay minimal and embedded directly inside the level layouts.",
+          "**Emergent Interactions.** Designing around reusable world tiles also opened up unexpected puzzle uses — such as copying solid collision objects to **block deadly projectiles** from hazards like *Turret*, letting familiar editing verbs double as defensive tools."
+        ]
+      },
+      {
+        type: "table",
+        heading: "Retrospective Critique (October 2026 Build Review)",
+        headers: ["Issue Identified", "Why It Hurts the Experience", "How I’d Fix It"],
+        rows: [
+          [
+            "**Free-Hovering Movement on a Grid**",
+            "Pairing slippery, unlocked movement with a grid puzzle that demands exact tile placement creates a contradiction — turning logic problems into precision frustration.",
+            "Switch to crisp **grid-locked movement** aligned directly to tile coordinates so inputs match the puzzle’s actual rules."
+          ],
+          [
+            "**Pick Up → Place → Use Flow**",
+            "Requiring players to grab a creature, drop it onto a target spot, and *then* trigger its power adds unnecessary steps. Playtesters struggled to learn the sequence quickly.",
+            "Streamline each creature into a **single-charge consumable** — removing extra inputs and drastically simplifying the tutorial."
+          ],
+          [
+            "**Tonal Clash on “Consuming” Creatures**",
+            "Consuming cute, mascot-like helpers risks feeling dark or sinister, clashing directly with *KopyCut*’s playful pastel art direction.",
+            "Reframe consumption diegetically (e.g., *cheering, lending a charge, and floating away*) to cut friction without breaking the cozy tone."
+          ]
+        ]
+      },
+      {
+        type: "text",
+        heading: "Why Revisiting Old Builds Matters",
+        body: "Game jam momentum makes it easy to normalize awkward mechanics once you’ve played your own controls a hundred times. Stepping back months later to audit *KopyCut* with fresh eyes surfaced two core lessons I carry into newer puzzle work: **movement feel must reinforce the puzzle’s spatial rules**, and **charming thematic flavor should never add extra steps to a player’s core action**."
       }
     ],
-    footer: ""
-  }
+
+    footer: "GameJamPlus+ 2025 — Team Barista (original art & music, no generative AI used)."
+  },
 ];
