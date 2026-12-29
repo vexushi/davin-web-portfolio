@@ -162,19 +162,19 @@ const GAMES = [
         heading: "Process, Prototyping & Iteration",
         style: "bullet",
         items: [
-          "**Rapid AI-Assisted Prototyping:** Built quick Godot 4 prototypes to validate brewing feel, pacing, and edge cases early, giving programmers concrete behavior to refactor rather than abstract specs.",
+          // "**Rapid AI-Assisted Prototyping:** Built quick Godot 4 prototypes to validate brewing feel, pacing, and edge cases early, giving programmers concrete behavior to refactor rather than abstract specs.",
           "**Keeping Design & Build Aligned:** Wrote a lightweight Godot 4 *EditorScript* CSV exporter to pull resource data straight into spreadsheets — reducing manual copy-paste drift between documentation and the playable build.",
           "**Playtest-First Validation:** Defined simple event triggers (*shop exits*, *brew attempts*, *encounter endings*) to check whether players actually engage with intended tension — distinguishing intentional full-bag skipping from unappealing items or unclear tutorial cues."
         ]
       },
-      {
-        type: "text",
-        heading: "What Playtesting Taught Me",
-        body: [
-          "One biggest takeaway from testing was **not trusting simple proxy metrics blindly**. On paper, balancing enemy rewards purely by raw HP + Shield makes shielded enemies look equally taxing — yet in actual play, discrete breakpoints like flat Shield Break turn some shielded fights into fast two-throw clears.",
-          "Future tuning passes should pair lightweight paper math with **turn/ingredient cost**, **incoming player threat**, and **real playtest behavior** — and treat leftover shop gold carefully depending on whether a player's bag was actually full."
-        ]
-      }
+      // {
+      //   type: "text",
+      //   heading: "What Playtesting Taught Me",
+      //   body: [
+      //     "One biggest takeaway from testing was **not trusting simple proxy metrics blindly**. On paper, balancing enemy rewards purely by raw HP + Shield makes shielded enemies look equally taxing — yet in actual play, discrete breakpoints like flat Shield Break turn some shielded fights into fast two-throw clears.",
+      //     "Future tuning passes should pair lightweight paper math with **turn/ingredient cost**, **incoming player threat**, and **real playtest behavior** — and treat leftover shop gold carefully depending on whether a player's bag was actually full."
+      //   ]
+      // }
     ],
 
     footer: "Detailed systems & economy audit documentation available upon request."
@@ -186,7 +186,7 @@ const GAMES = [
     banner: "", // Optional: wide hero screenshot or key art (e.g. "assets/games/cat-notes-banner.png")
     summary: "A cozy isometric spatial puzzle game inspired by Is This Seat Taken?, created for GIMERSIA Inspire 2025 (2nd Place Winner, Best Visual Nominee). Playing from a first-person perspective as an overly organized pet owner, players arrange fussy cats into sleeping spots by tracking shifting preferences that double as the game’s story.",
     role: "Game Designer, Narrative Designer, Music Composer",
-    team: "StudioBarista (4-person jam team) · Nov – Dec 2025",
+    team: "StudioBarista (4-person jam team) | Nov – Dec 2025",
     genre: "Isometric Spatial Puzzle",
     tags: "2D, isometric, spatial puzzle, cozy, narrative, point & click",
     tools: "Godot 4, Figma",
@@ -239,7 +239,7 @@ const GAMES = [
       {
         type: "table",
         heading: "Key Design Decisions & Trade-Offs",
-        headers: ["Design Problem", "Decision Made", "Why (Reasoning)"],
+        headers: ["Design Problem", "Decision Made", "Reasoning"],
         rows: [
           [
             "**Avoiding a 1:1 Clone**",
@@ -265,7 +265,7 @@ const GAMES = [
       },
       {
         type: "text",
-        heading: "When Narrative Drives the Difficulty Curve",
+        heading: "Narrative Drives the Difficulty Curve",
         body: [
           "Designing levels and narrative simultaneously created an unexpected trade-off: story beats directly reshaped puzzle complexity. When the plot called for certain cats to be absent from a stage, fewer pieces immediately made the puzzle easier and risked flattening the difficulty curve.",
           "In mid-to-late stages, I solved that by layering **conflicting individual preferences** onto the remaining cats to keep the thinking dense. Yet in the final stages — during the story’s *moment of resolve* after the climax — I chose **not** to force difficulty back up, letting the gentler puzzles mirror the emotional cooldown of the ending."
@@ -282,7 +282,7 @@ const GAMES = [
     banner: "", // Optional: wide key art or Stage 1 title capture (e.g. "assets/games/get-flagged-banner.png")
     summary: "A short puzzle game built to subvert player expectations and existing game mental models — created for Garena Game Jam 3 (2nd Runner-Up / 3rd Place) under the theme “Nothing Works as Expected.” **Best played first before reading below so the stage twists land unspoiled.**",
     role: "Game Designer", // Update if you also handled programming, art, or audio
-    team: "qichu (Collaborative Jam Team) · Feb 2026",
+    team: "StudioBarista (4-person jam team) | Feb 2026",
     genre: "Meta / Rule-Subversion Puzzle",
     tags: "Puzzle, experimental, mental models, comedy, ragebait",
     tools: "Godot 4",
@@ -355,7 +355,7 @@ const GAMES = [
     banner: "", // Best fit: cropped key art of Cursor & the creatures (from pitch deck)
     summary: "A casual grid-based puzzle game developed with Team Barista for GameJamPlus+ 2025. Players guide Cursor through a pastel computer world by editing terrain tiles beneath her — using single-use, whimsical creatures to copy, cut, and paste paths toward the goal.",
     role: "Game Designer, Music Composer",
-    team: "Team Barista (11-person jam team) · Nov 2025",
+    team: "StudioBarista | Nov 2025",
     genre: "Tile-Editing Spatial Puzzle",
     tags: "2D, pastel, grid-based puzzle, cozy, computer world",
     tools: "Godot Engine",
@@ -414,11 +414,11 @@ const GAMES = [
       },
       {
         type: "text",
-        heading: "Why Revisiting Old Builds Matters",
+        heading: "Revisiting Old Builds",
         body: "Game jam momentum makes it easy to normalize awkward mechanics once you’ve played your own controls a hundred times. Stepping back months later to audit *KopyCut* with fresh eyes surfaced two core lessons I carry into newer puzzle work: **movement feel must reinforce the puzzle’s spatial rules**, and **charming thematic flavor should never add extra steps to a player’s core action**."
       }
     ],
 
-    footer: "GameJamPlus+ 2025 — Team Barista (original art & music, no generative AI used)."
+    footer: "GameJamPlus+ 2025 — StudioBarista."
   },
 ];
