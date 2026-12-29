@@ -96,9 +96,9 @@ const GAMES = [
     team: "StudioBarista | Dec 2026 – Present",
     genre: "Turn-Based Alchemy Roguelike",
     tags: "Turn-based combat, modular crafting, 2D side-scrolling, hand-drawn",
-    tools: "Godot 4 (GDScript), Figma, Google Sheets",
+    tools: "Godot 4, Figma, Google Sheets",
     platform: "Windows, Web HTML (itch.io)",
-    itchUrl: "https://vexushi.itch.io/magnum-opus",
+    itchUrl: "https://qichu.itch.io/magnum-opus",
 
     sections: [
       {
@@ -279,23 +279,74 @@ const GAMES = [
   {
     id: "get-flagged",
     title: "Get Flagged!",
-    banner: "",
-    summary: "Short description for Get Flagged!. Replace this with your own context.",
-    role: "",
-    team: "",
-    genre: "Genre here",
-    tags: "Tag 1, Tag 2, Tag 3",
-    tools: "",
-    platform: "Platform here",
-    itchUrl: "#",
+    banner: "", // Optional: wide key art or Stage 1 title capture (e.g. "assets/games/get-flagged-banner.png")
+    summary: "A short puzzle game built to subvert player expectations and existing game mental models — created for Garena Game Jam 3 (2nd Runner-Up / 3rd Place) under the theme “Nothing Works as Expected.” **Best played first before reading below so the stage twists land unspoiled.**",
+    role: "Game Designer", // Update if you also handled programming, art, or audio
+    team: "qichu (Collaborative Jam Team) · Feb 2026",
+    genre: "Meta / Rule-Subversion Puzzle",
+    tags: "Puzzle, experimental, mental models, comedy, ragebait",
+    tools: "Godot 4",
+    platform: "Windows (itch.io)",
+    itchUrl: "https://qichu.itch.io/get-flagged", // Replace "#" with the direct itch.io link to Get Flagged!
+
     sections: [
       {
         type: "text",
-        heading: "Heading",
-        body: "Add your contributions and design notes for Get Flagged! here."
+        heading: "Working With a Theme Instead of a Core Loop",
+        body: [
+          "Unlike my other projects, *Get Flagged!* was not built around one recurring mechanic. Built spontaneously during **Garena Game Jam 3** under the theme ***“Nothing Works as Expected,”*** it came out of rapid brainstorming and simultaneous prototyping — the most collective jam process I’ve worked on, with everyone tossing in unexpected ideas and filtering out what wasn’t realistic in the jam window.",
+          "Our first pitch — moving a **UI element** instead of the player in a classic first-person view — was playful, but couldn’t carry an entire game on its own. We explored other directions (*manipulating the camera*, *messing with progress bars and timers*, *swapping the controlled object*), yet each one hit the same wall: **a single weird trick only surprises players once.** Once the first stage reveals the gimmick, the rest of the game stops breaking expectations."
+        ]
+      },
+      {
+        type: "image",
+        heading: "",
+        image: "", // Optional: non-spoiler 3-panel strip showing Stages 1 -> 2 -> 3 setup (remove block if unused)
+        width: "100%",
+        height: "",
+        alt: "Non-spoiler progression comparing early stages in Get Flagged!",
+        caption: "*Each stage borrows a familiar element from the previous one to rebuild pattern recognition — right before flipping the rule.*"
+      },
+      {
+        type: "table",
+        heading: "How We Sustained Surprise (Without Spoiling the Whole Game)",
+        headers: ["Stage Setup", "Mental Model Built", "How the Twist Breaks It"],
+        rows: [
+          [
+            "**Stage 1**",
+            "Introduces the controllable object and the consistent objective (reach the flag).",
+            "Establishes the baseline pattern players expect future stages to expand on."
+          ],
+          [
+            "**Stage 2**",
+            "Shows the *exact same* object and flag layout, signaling a normal follow-up stage.",
+            "**Flips the roles** between the player-controlled object and the flag."
+          ],
+          [
+            "**Stage 3**",
+            "Reverts back to Stage 1’s framing, now with a timer added on screen.",
+            "Players brace for time pressure, only to discover **the timer never counts down**."
+          ]
+        ]
+      },
+      {
+        type: "text",
+        heading: "Weaponizing Pattern Recognition",
+        body: "Instead of picking one gimmick, we combined our strongest ideas under one constant goal — that is **capturing the flag** — while changing the rule each stage. Players naturally look for repetition: Stage 1 teaches, Stage 2 builds, and Stage 3 combines. *Get Flagged!* mimics that ramp intentionally at the start of every stage so players feel confident about what’s coming, making each reversal hit harder without feeling completely disconnected."
+      },
+      {
+        type: "list",
+        heading: "Post-Jam Critique & Takeaways",
+        style: "bullet",
+        items: [
+          "**The blurry line between cleverness and annoyance:** Even after placing 3rd, I look back on this project critically rather than uncritically praising it. Subverting expectations sits right beside frustration — what many players call *“ragebait games”* — where unpredictability creates intrigue and irritation at the same time.",
+          "**Why it worked for a jam:** In a short, theme-driven showcase, maximizing playfulness and surprise matters more than long-term mechanical depth. Every twist stayed brief enough that experimentation felt funny rather than punishing.",
+          "**What I’d tighten for a fuller game:** Grounding each trick in clearer *before-and-after readability* — making sure players instantly laugh and see the logic behind a twist rather than wondering whether a stage is actually bugged."
+        ]
       }
     ],
-    footer: ""
+
+    footer: "Garena Game Jam 3 (Feb 2026) — 2nd Runner-Up (3rd Place)."
   },
 
   {
@@ -309,7 +360,7 @@ const GAMES = [
     tags: "Tag 1, Tag 2, Tag 3",
     tools: "",
     platform: "Platform here",
-    itchUrl: "#",
+    itchUrl: "https://qichu.itch.io/kopycut",
     sections: [
       {
         type: "text",
