@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Davin Kusuma — Ludography</title>
+
+  <!-- Google Fonts: Space Grotesk (headings) & Raleway (body)
+       TODO: Copy the same three Google Fonts <link> tags from index.html here -->
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+       <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+       <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Shared stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- =========================
+       LUDOGRAPHY PAGE WRAPPER
+       ========================= -->
+  <div class="ludography-layout">
+
+    <!-- LEFT STICKY SIDEBAR: Logo + Primary Nav + Divider + Game Selector -->
+    <aside class="ludography-sidebar">
+      <!-- Brand wordmark -->
+      <a href="index.html" class="brand-link" aria-label="Davin Kusuma — Home">
+        <img src="assets/icon.svg" alt="Davin" class="brand-logo">
+      </a>
+
+      <!-- Two side-by-side nav columns separated by a vertical line -->
+      <div class="nav-columns">
+        <!-- Primary page selector -->
+        <nav class="primary-nav" aria-label="Main navigation">
+          <a href="index.html" class="nav-btn">Overview</a>
+          <a href="ludography.html" class="nav-btn is-active" aria-current="page">Ludography</a>
+          <a href="#" class="nav-btn">Tools</a>
+        </nav>
+
+        <!-- Vertical divider line -->
+        <div class="nav-divider" aria-hidden="true"></div>
+
+        <!-- Game selector list (auto-generated from games.js) -->
+        <nav id="game-nav" class="game-nav" aria-label="Games list"></nav>
+      </div>
+    </aside>
+
+    <!-- RIGHT SCROLLABLE CONTENT: Active game details (auto-generated from games.js) -->
+    <main id="game-content" class="game-content"></main>
+
+  </div>
+
+  <!-- Game data first, then rendering script -->
+  <script src="games.js"></script>
+  <script src="ludography.js"></script>
+</body>
+</html>
