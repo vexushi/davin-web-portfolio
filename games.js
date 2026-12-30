@@ -93,7 +93,7 @@ const GAMES = [
     banner: "", // Example: "assets/games/magnum-opus-banner.gif"
     summary: "A turn-based alchemy roguelike built around improvised potion crafting, tight inventory limits, and wave-paced decision making. You mix ingredients mid-combat to handle shifting enemy threats, without relying on a memorized recipe book.",
     role: "Game Designer (Systems, FTUE & Balance), Music Composer",
-    team: "StudioBarista · Dec 2026 – Present",
+    team: "StudioBarista | Dec 2026 – Present",
     genre: "Turn-Based Alchemy Roguelike",
     tags: "Turn-based combat, modular crafting, 2D side-scrolling, hand-drawn",
     tools: "Godot 4, Figma, Google Sheets",
@@ -112,14 +112,14 @@ const GAMES = [
         imageWidth: "42%",
         alt: "Magnum Opus modular potion-crafting diagram",
         paragraphs: [
-          "I aim to make an experience that values **improvisation over memorization.** Fixed recipe books tend to create two problems: early on, players feel like they have to check a chart just to act; later, runs flatten out once they find one favorite potion. Every brew here follows three simple rules instead: **1 Base** (*Harmstone*, *Testudon Shell*, or *Golden Dust* — which requires an elemental typing to work —), **0–1 Optional Typing**, and **0–3 Stackable Modifiers**.",
+          "I aim to make an experience that values **improvisation over memorization.** Fixed recipe books tend to create two problems. Early on, players feel like they have to check a chart just to act. Then later, runs flatten out once they find one favorite potion. Every brew here follows three simple rules instead: **1 Base** (*Harmstone*, *Testudon Shell*, or *Golden Dust* — which requires an elemental typing to work —), **0–1 Optional Typing**, and **0–3 Stackable Modifiers**.",
           "Because every ingredient feeds into the same three parameters (**Power, Duration, and Type**), a small roster still opens up a lot of combinations. Live color-coded tooltips show the exact outcome before you throw, so crafting stays deliberate without asking players to do mental math."
         ]
       },
       {
         type: "table",
         heading: "Key Design Decisions & Trade-Offs",
-        headers: ["Design Problem", "Decision Made", "Why (Reasoning)"],
+        headers: ["Design Problem", "Decision Made", "Reasoning"],
         rows: [
           [
             "**Hoarding & Solved Builds**",
@@ -128,7 +128,7 @@ const GAMES = [
           ],
           [
             "**Gold Outpacing the Shop**",
-            "Flagged payout pacing and item prices as the real fix, leaving shelf stock and variety lean.",
+            "Flagged currency reward pacing and item prices as the real fix, leaving shelf stock and variety lean.",
             "Adding more stock or extra options usually solves a surplus by making players stronger, which softens RNG adaptation and invites power creep. Keeping scarcity intact makes each wave feel sharper."
           ],
           [
@@ -295,7 +295,7 @@ const GAMES = [
         heading: "Working With a Theme Instead of a Core Loop",
         body: [
           "Unlike my other projects, *Get Flagged!* was not built around one recurring mechanic. Built spontaneously during **Garena Game Jam 3** under the theme ***“Nothing Works as Expected,”*** it came out of rapid brainstorming and simultaneous prototyping — the most collective jam process I’ve worked on, with everyone tossing in unexpected ideas and filtering out what wasn’t realistic in the jam window.",
-          "Our first pitch — moving a **UI element** instead of the player in a classic first-person view — was playful, but couldn’t carry an entire game on its own. We explored other directions (*manipulating the camera*, *messing with progress bars and timers*, *swapping the controlled object*), yet each one hit the same wall: **a single weird trick only surprises players once.** Once the first stage reveals the gimmick, the rest of the game stops breaking expectations."
+          "Our first pitch — moving a **UI element** instead of the player in a classic first-person view — was playful, but couldn’t carry an entire game on its own. We explored other directions (*manipulating the camera*, *messing with progress bars and timers*, *swapping the controlled object*), yet each one hit the same problem — **a single weird trick only surprises players once.** Once the first stage reveals the gimmick, the rest of the game stops breaking expectations."
         ]
       },
       {
@@ -353,7 +353,7 @@ const GAMES = [
     id: "kopycut",
     title: "KopyCut",
     banner: "", // Best fit: cropped key art of Cursor & the creatures (from pitch deck)
-    summary: "A casual grid-based puzzle game developed with Team Barista for GameJamPlus+ 2025. Players guide Cursor through a pastel computer world by editing terrain tiles beneath her — using single-use, whimsical creatures to copy, cut, and paste paths toward the goal.",
+    summary: "A casual grid-based puzzle game developed with StudioBarista for GameJamPlus+ 2025. Players guide Cursor through a pastel computer world by editing terrain tiles beneath her — using single-use, whimsical creatures to copy, cut, and paste paths toward the goal.",
     role: "Game Designer, Music Composer",
     team: "StudioBarista | Nov 2025",
     genre: "Tile-Editing Spatial Puzzle",
@@ -401,7 +401,7 @@ const GAMES = [
             "Switch to crisp **grid-locked movement** aligned directly to tile coordinates so inputs match the puzzle’s actual rules."
           ],
           [
-            "**Pick Up → Place → Use Flow**",
+            "**Action Flow (Pick Up → Place → Use)**",
             "Requiring players to grab a creature, drop it onto a target spot, and *then* trigger its power adds unnecessary steps. Playtesters struggled to learn the sequence quickly.",
             "Streamline each creature into a **single-charge consumable** — removing extra inputs and drastically simplifying the tutorial."
           ],

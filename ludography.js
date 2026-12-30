@@ -259,7 +259,8 @@
     metaRows.forEach(([label, value]) => {
       if (!value) return;
       const row = createEl("div", "game-meta-row");
-      const dt = createEl("dt", "game-meta-label", `${label} \u2192`);
+      // const dt = createEl("dt", "game-meta-label", `${label} \u2192`);
+      const dt = createEl("dt", "game-meta-label", `${label}:`);
       const dd = createFormattedEl("dd", "game-meta-value", value);
       row.appendChild(dt);
       row.appendChild(dd);
