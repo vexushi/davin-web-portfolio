@@ -267,7 +267,7 @@ const GAMES = [
         type: "text",
         heading: "Narrative Drives the Difficulty Curve",
         body: [
-          "Designing levels and narrative simultaneously created an unexpected trade-off: story beats directly reshaped puzzle complexity. When the plot called for certain cats to be absent from a stage, fewer pieces immediately made the puzzle easier and risked flattening the difficulty curve.",
+          "Designing levels and narrative simultaneously created an unexpected trade-off where story beats directly reshaped puzzle complexity. When the plot called for certain cats to be absent from a stage, fewer pieces immediately made the puzzle easier and risked flattening the difficulty curve.",
           "In mid-to-late stages, I solved that by layering **conflicting individual preferences** onto the remaining cats to keep the thinking dense. Yet in the final stages — during the story’s *moment of resolve* after the climax — I chose **not** to force difficulty back up, letting the gentler puzzles mirror the emotional cooldown of the ending."
         ]
       }
