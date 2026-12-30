@@ -19,6 +19,9 @@
   --size-nav: 32px;             /* Overview, Ludography, Tools */
   --size-heading: 24px;         /* Experiences, Achievements, Education */
   --size-body: 18px;            /* Paragraphs & list items */
+
+  /* Shared Top Bar (Logo + Scrolling Marquee) */
+  --topbar-height: clamp(88px, 11.5vh, 124px);
 }
 
 /* =========================================================
@@ -44,6 +47,58 @@ body {
 }
 
 /* =========================================================
+   2B. FIXED TOP BAR (Logo + Infinite Scrolling Page Name)
+   Solid --color-bg clips scrolled content cleanly behind it.
+   ========================================================= */
+.top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  height: var(--topbar-height);
+  display: flex;
+  align-items: center;
+  gap: clamp(28px, 4vw, 64px);
+  padding-left: clamp(28px, 4vw, 76px);
+  background-color: var(--color-bg);
+}
+
+.marquee {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden; /* Clips repeating text cleanly beside the logo */
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.marquee-group {
+  display: flex;
+  align-items: center;
+  gap: clamp(20px, 2vw, 32px);
+  padding-right: clamp(20px, 2vw, 32px);
+  font-family: var(--font-heading);
+  font-size: clamp(18px, 1.3vw, 24px);
+  font-weight: 500;
+  color: var(--color-muted);
+  white-space: nowrap;
+  user-select: none;
+}
+
+@keyframes marqueeScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* =========================================================
    3. PAGE LAYOUT (Matches 1920x1080 Ruler Guides, 100% fluid)
    Vertical Guides:
    - X = 480px  (25%)   -> Intro column starts
@@ -65,20 +120,20 @@ body {
 }
 
 /* =========================================================
-   4. LEFT SIDEBAR (Logo + Text Navigation)
+   4. LEFT SIDEBAR (Text Navigation below fixed Top Bar)
    ========================================================= */
 .sidebar {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  padding-top: clamp(44px, 7vh, 76px);
+  padding-top: calc(var(--topbar-height) + 18px);
   padding-left: clamp(28px, 4vw, 76px);
   padding-right: 24px;
-  gap: clamp(32px, 4.8vh, 52px);
 }
 
 .brand-link {
   display: inline-block;
+  flex-shrink: 0;
   line-height: 0;
   transition: transform 0.2s ease;
 }
@@ -138,7 +193,7 @@ body {
   display: grid;
   grid-template-columns: 35fr 27.5fr;
   align-items: start;
-  padding-top: clamp(120px, 23vh, 250px);
+  padding-top: clamp(148px, 23vh, 250px);
   padding-right: 10.5vw;
   padding-bottom: clamp(48px, 10vh, 108px);
 }
@@ -279,6 +334,10 @@ body {
     animation: none;
   }
 
+  .marquee-track {
+    animation: none;
+  }
+
   .brand-link,
   .nav-btn,
   .social-link {
@@ -290,10 +349,15 @@ body {
    7. RESPONSIVE ADJUSTMENTS (Tablet & Mobile)
    ========================================================= */
 @media (max-width: 1120px) {
+  .top-bar {
+    padding-left: 32px;
+    gap: 24px;
+  }
+
   .page-layout {
     grid-template-columns: 1fr;
     gap: 40px;
-    padding: 36px 32px;
+    padding: calc(var(--topbar-height) + 8px) 32px 36px;
   }
 
   .sidebar {
@@ -331,8 +395,13 @@ body {
 }
 
 @media (max-width: 600px) {
+  .top-bar {
+    padding-left: 20px;
+    gap: 16px;
+  }
+
   .page-layout {
-    padding: 28px 20px;
+    padding: calc(var(--topbar-height) + 4px) 20px 28px;
   }
 
   .nav-btn {
@@ -360,15 +429,14 @@ body {
 
 .ludography-sidebar {
   position: sticky;
-  top: 0;
+  top: var(--topbar-height);
   align-self: start;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  padding-top: clamp(44px, 7vh, 76px);
+  padding-top: 18px;
   padding-left: clamp(28px, 4vw, 76px);
   padding-right: 32px;
-  gap: clamp(32px, 4.8vh, 52px);
 }
 
 .nav-columns {
@@ -423,9 +491,9 @@ body {
   transform: none;
 }
 
-/* --- Right Content Area --- */
+/* --- Right Content Area (pushed down below fixed Top Bar) --- */
 .game-content {
-  padding-top: clamp(64px, 10vh, 108px);
+  padding-top: calc(var(--topbar-height) + 18px);
   padding-right: 10.5vw;
   padding-bottom: clamp(64px, 12vh, 120px);
   padding-left: clamp(24px, 2vw, 48px);
@@ -662,7 +730,7 @@ body {
 
   .ludography-sidebar {
     position: static;
-    padding: 36px 32px 0;
+    padding: calc(var(--topbar-height) + 12px) 32px 0;
     gap: 24px;
   }
 
@@ -696,7 +764,7 @@ body {
 
 @media (max-width: 600px) {
   .ludography-sidebar {
-    padding: 28px 20px 0;
+    padding: calc(var(--topbar-height) + 8px) 20px 0;
   }
 
   .game-nav-btn {
