@@ -294,7 +294,7 @@ const GAMES = [
   {
     id: "get-flagged",
     title: "Get Flagged!",
-    banner: "", // Optional: wide key art or Stage 1 title capture (e.g. "assets/games/get-flagged-banner.png")
+    banner: "assets/get_flagged/header.png", // Optional: wide key art or Stage 1 title capture (e.g. "assets/games/get-flagged-banner.png")
     summary: "A short puzzle game built to subvert player expectations and existing game mental models — created for Garena Game Jam 3 (2nd Runner-Up / 3rd Place) under the theme “Nothing Works as Expected.” **Best played first before reading below so the stage twists land unspoiled.**",
     role: "Game Designer", // Update if you also handled programming, art, or audio
     team: "StudioBarista (4-person jam team) | Feb 2026",
@@ -316,10 +316,10 @@ const GAMES = [
       {
         type: "image",
         heading: "",
-        image: "", // Optional: non-spoiler 3-panel strip showing Stages 1 -> 2 -> 3 setup (remove block if unused)
+        image: "assets/get_flagged/stage1.gif", // Optional: non-spoiler 3-panel strip showing Stages 1 -> 2 -> 3 setup (remove block if unused)
         width: "100%",
         height: "",
-        alt: "Non-spoiler progression comparing early stages in Get Flagged!",
+        alt: "Progression comparing early stages in Get Flagged!",
         caption: "*Each stage borrows a familiar element from the previous one to rebuild pattern recognition — right before flipping the rule.*"
       },
       {
@@ -367,7 +367,7 @@ const GAMES = [
   {
     id: "kopycut",
     title: "KopyCut",
-    banner: "", // Best fit: cropped key art of Cursor & the creatures (from pitch deck)
+    banner: "assets/kopycut/header.png", // Best fit: cropped key art of Cursor & the creatures (from pitch deck)
     summary: "A casual grid-based puzzle game developed with StudioBarista for GameJamPlus+ 2025. Players guide Cursor through a pastel computer world by editing terrain tiles beneath her — using single-use, whimsical creatures to copy, cut, and paste paths toward the goal.",
     role: "Game Designer, Music Composer",
     team: "StudioBarista | Nov 2025",
@@ -389,7 +389,7 @@ const GAMES = [
       {
         type: "image",
         heading: "",
-        image: "", // Drop in your existing [img]: KopyCut gameplay loop (matches the deck's Game Loop slide)
+        image: "assets/kopycut/game_loop.png", // Drop in your existing [img]: KopyCut gameplay loop (matches the deck's Game Loop slide)
         width: "100%",
         height: "",
         alt: "KopyCut core gameplay loop diagram",
@@ -397,7 +397,7 @@ const GAMES = [
       },
       {
         type: "media-text",
-        image: "", // Suggested: in-game screenshot of Cursor, tiles, and Copy/Turret creatures
+        image: "assets/kopycut/stage.png", // Suggested: in-game screenshot of Cursor, tiles, and Copy/Turret creatures
         imageWidth: "42%",
         alt: "In-game view of KopyCut tile grid and computer-world creatures",
         paragraphs: [
