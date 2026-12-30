@@ -90,7 +90,7 @@ const GAMES = [
   {
     id: "magnum-opus",
     title: "Magnum Opus",
-    banner: "", // Example: "assets/games/magnum-opus-banner.gif"
+    banner: "assets/magnum_opus/header.png", // Example: "assets/games/magnum-opus-banner.gif"
     summary: "A turn-based alchemy roguelike built around improvised potion crafting, tight inventory limits, and wave-paced decision making. You mix ingredients mid-combat to handle shifting enemy threats, without relying on a memorized recipe book.",
     role: "Game Designer (Systems, FTUE & Balance), Music Composer",
     team: "StudioBarista | Dec 2026 – Present",
@@ -108,12 +108,22 @@ const GAMES = [
       },
       {
         type: "media-text",
-        image: "", // Example: "assets/games/magnum-opus-diagram.png"
+        image: "assets/magnum_opus/brewing_station.png", // Example: "assets/games/magnum-opus-diagram.png"
         imageWidth: "42%",
         alt: "Magnum Opus modular potion-crafting diagram",
         paragraphs: [
           "I aim to make an experience that values **improvisation over memorization.** Fixed recipe books tend to create two problems. Early on, players feel like they have to check a chart just to act. Then later, runs flatten out once they find one favorite potion. Every brew here follows three simple rules instead: **1 Base** (*Harmstone*, *Testudon Shell*, or *Golden Dust* — which requires an elemental typing to work —), **0–1 Optional Typing**, and **0–3 Stackable Modifiers**.",
           "Because every ingredient feeds into the same three parameters (**Power, Duration, and Type**), a small roster still opens up a lot of combinations. Live color-coded tooltips show the exact outcome before you throw, so crafting stays deliberate without asking players to do mental math."
+        ]
+      },
+      {
+        type: "media-text",
+        image: "assets/magnum_opus/upgrades_and_abilities.png", // Optional: screenshot of the PS Ability button or Cauldron Upgrade draft
+        imageWidth: "42%",
+        alt: "Magnum Opus Philosopher's Stone abilities and Cauldron Upgrade selection screen",
+        paragraphs: [
+          "**Mid-Run Progression: Active & Passive Layers.** Once players get comfortable with the base crafting rules, runs need a reason to evolve beyond throwing basic *Harmstones* every turn. I worked on two complementary layers to push that forward: **Philosopher's Stone (PS) Abilities** and **Cauldron Upgrades**.",
+          "**PS Abilities** are rechargeable active skills fueled by PS charges. Alongside innate charge sinks (*Transmute* and *Vital Mend*), acquirable actives act as tactical rule-breakers — letting players detonate active DoTs (*Catalyze*), double-cast a potion (*Twin Vessel*), or bypass shields (*Alchemical Pierce*) — while keeping the cauldron at the center of combat. **Cauldron Upgrades** sit underneath as condition-driven passives that reward how you brew, such as rotating elements, stacking modifiers, generating PS charges, or triggering shield breaks."
         ]
       },
       {
@@ -125,6 +135,11 @@ const GAMES = [
             "**Hoarding & Solved Builds**",
             "Set a strict **8-slot bag limit** and changed shops from fixed bundles to **single-unit buying**.",
             "If players can carry everything, shopping stops being a choice. Limited slots force triage, so leaving gold unspent on a full bag can actually be the intended tension."
+          ],
+          [
+            "**Repetitive *Harmstone* Spam**",
+            "Built **PS Abilities** around rule-breaking charges and **Cauldron Upgrades** around brewing conditions instead of flat stat boosts.",
+            "Flat damage upgrades just make the safest potion stronger. Tying passives to multi-element play, modifier stacks, or shield breaks encourages experimentation mid-run, and keeping bonuses order-independent avoids punishing players for how they sequence their casts."
           ],
           [
             "**Gold Outpacing the Shop**",
@@ -145,17 +160,17 @@ const GAMES = [
             "**Text-Heavy Tutorials**",
             "Built early stages around **dynamic tooltips** and scripted interaction beats with minimal text.",
             "Players remember rules they actually use to clear a fight. Introducing combos, mandatory typing, and active ability charges one stage at a time eases them in before opening up the full loop."
-          ]
+          ],
         ]
       },
       {
         type: "image",
         heading: "",
-        image: "", // Example: "assets/games/magnum-opus-ui-flow.png"
+        image: "assets/magnum_opus/shop.png", // Example: "assets/games/magnum-opus-ui-flow.png"
         width: "100%",
-        height: "320px",
+        height: "480px",
         alt: "Gameplay screenshot showing cauldron tooltip feedback or shop triage screen",
-        caption: "*Live cauldron previews and tight shop choices keep decisions clear without hiding the rules behind extra menus.*"
+        caption: "*Live bag previews and tight shop choices keep decisions clear without hiding the rules behind extra menus.*"
       },
       {
         type: "list",
@@ -183,7 +198,7 @@ const GAMES = [
   {
     id: "cat-notes",
     title: "Cat Notes",
-    banner: "", // Optional: wide hero screenshot or key art (e.g. "assets/games/cat-notes-banner.png")
+    banner: "assets/cat_notes/header.png", // Optional: wide hero screenshot or key art (e.g. "assets/games/cat-notes-banner.png")
     summary: "A cozy isometric spatial puzzle game inspired by Is This Seat Taken?, created for GIMERSIA Inspire 2025 (2nd Place Winner, Best Visual Nominee). Playing from a first-person perspective as an overly organized pet owner, players arrange fussy cats into sleeping spots by tracking shifting preferences that double as the game’s story.",
     role: "Game Designer, Narrative Designer, Music Composer",
     team: "StudioBarista (4-person jam team) | Nov – Dec 2025",
@@ -205,11 +220,11 @@ const GAMES = [
       {
         type: "image",
         heading: "",
-        image: "", // Drop in your existing [img]: Cat Notes gameplay loop
-        width: "100%",
-        height: "", // Keeps natural aspect ratio without cropping
+        image: "assets/cat_notes/game_loop.svg", // Drop in your existing [img]: Cat Notes gameplay loop
+        width: "",
+        height: "280px", // Keeps natural aspect ratio without cropping
         alt: "Cat Notes gameplay loop diagram",
-        caption: "*Cat Notes core gameplay loop: read shifting preferences, place cats, verify audiovisual feedback, and progress the story.*"
+        caption: "Cat Notes core gameplay loop"
       },
       {
         type: "text",
