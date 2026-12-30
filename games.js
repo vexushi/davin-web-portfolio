@@ -233,7 +233,7 @@ const GAMES = [
       },
       {
         type: "media-text",
-        image: "", // Drop in your existing [gif]: Cat-to-cat affinity
+        image: "assets/cat_notes/rules.png", // Drop in your existing [gif]: Cat-to-cat affinity
         imageWidth: "42%",
         alt: "GIF showing cat-to-cat affinity affecting sleeping preferences",
         paragraphs: [
@@ -243,7 +243,7 @@ const GAMES = [
       },
       {
         type: "media-text",
-        image: "", // Drop in your existing [gif]: Environmental toggle (TV)
+        image: "assets/cat_notes/tv.gif", // Drop in your existing [gif]: Environmental toggle (TV)
         imageWidth: "42%",
         alt: "GIF showing environmental toggles affecting cat preferences",
         paragraphs: [
